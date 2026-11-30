@@ -1,0 +1,15 @@
+{
+  "name": "ai-for-operators",
+  "description": "Claude skills for operators: briefs, prioritisation, handovers and long-running agent memory.",
+  "owner": {
+    "name": "Farquhar",
+    "url": "https://github.com/farqhar"
+  },
+  "plugins": [
+    {
+      "name": "ai-for-operators",
+      "source": "./",
+      "description": "Project brief interviewer and checker, weighted prioritisation matrix, session handover, and agent memory rollover. Every skill proposes before it changes anything."
+    }
+  ]
+}

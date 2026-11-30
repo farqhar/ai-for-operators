@@ -1,0 +1,19 @@
+{
+  "name": "ai-for-operators",
+  "version": "0.1.0",
+  "description": "Skills for people setting up AI for a team without being the engineer: project briefs, prioritisation, session handovers and agent memory that survives day 40.",
+  "author": {
+    "name": "Farquhar",
+    "url": "https://github.com/farqhar"
+  },
+  "homepage": "https://github.com/farqhar/ai-for-operators",
+  "repository": "https://github.com/farqhar/ai-for-operators",
+  "license": "MIT",
+  "keywords": ["operators", "non-technical", "project-brief", "prioritisation", "agent-memory", "handover"],
+  "skills": [
+    "./agent-ops/agent-memory/skill/",
+    "./agent-ops/session-handover/skill/",
+    "./operator-templates/project-brief/skill/",
+    "./operator-templates/prioritisation-matrix/skill/"
+  ]
+}

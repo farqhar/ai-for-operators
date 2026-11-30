@@ -3,6 +3,12 @@ for everyday people
 
 **The bits nobody demos: briefs, handovers, and agents that survive day 40.**
 
+Install every skill in one go from a Claude Code session:
+
+```text
+/plugin install ai-for-operators --marketplace farqhar/ai-for-operators
+```
+
 ## What it is
 A growing kit of generic, reusable pieces: Claude skills (`SKILL.md`), fill-in templates (markdown/CSV) and patterns for agents that run for weeks. Each lives in its own folder with a README, the files, and a fictional worked example.
 
@@ -24,8 +30,7 @@ ai-for-operators/
 ├── context-kit/          # spend fewer credits: audit, lean project layout, skill
 ├── file-organisation/    # keep files findable by people and agents
 ├── agent-ops/            # patterns for long-running agents
-├── operator-templates/   # briefs, prioritisation, stage-gates
-└── adoption/             # how non-technical teams take AI up
+└── operator-templates/   # briefs, prioritisation, model choice
 ```
 
 ## Available now

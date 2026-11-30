@@ -51,7 +51,7 @@ fail on real work, not because you're worried it might.
 Two other dials often save as much as changing models, with less risk:
 
 1. **Feed it less.** Most cost is what the model *reads*. A short brief and a summary beat
-   pasting the whole folder. See the [context kit](../../context-kit/).
+   pasting the whole folder. See the [context kit](https://github.com/farqhar/context-diet).
 2. **Turn down the effort.** Newer models let you choose how hard they think (Claude Code and
    the API have an *effort* setting). Low effort on a big model is often enough for routine work
    and costs a fraction of high effort.

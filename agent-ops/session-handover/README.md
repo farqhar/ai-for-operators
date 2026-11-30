@@ -73,7 +73,7 @@ or zip it and upload it in the Skills section of the Claude app's settings.
 **3.** At the end of a session, say *"wrap up"*. At the start of the next, say *"pick up"*.
 
 Works on its own. Works best with [agent memory](../agent-memory/) for the lasting decisions, and the
-[context kit scaffold](../../context-kit/scaffold/), which already has `work/status.md`.
+[context kit scaffold](https://github.com/farqhar/context-diet/tree/main/scaffold), which already has `work/status.md`.
 
 ## Tips
 

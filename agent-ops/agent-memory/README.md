@@ -98,5 +98,5 @@ sets how far below the cap to trim back to (default 0.6 of the cap).
 
 - **[Session handover](../session-handover/)** writes decisions into this memory at the end of
   each session.
-- **[Context kit](../../context-kit/)** can measure what `live.md` costs you:
+- **[Context kit](https://github.com/farqhar/context-diet)** can measure what `live.md` costs you:
   `python3 context-audit.py .`

@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "deny": [
-      "Read(./archive/**)",
-      "Read(./data/raw/**)"
-    ]
-  }
-}

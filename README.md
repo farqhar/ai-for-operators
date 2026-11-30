@@ -27,7 +27,7 @@ Most AI material is either a demo or a framework. The hard part sits in between:
 ## Structure
 ```
 ai-for-operators/
-├── context-kit/          # spend fewer credits: audit, lean project layout, skill
+├── context-kit/          # moved: see farqhar/context-diet
 ├── file-organisation/    # keep files findable by people and agents
 ├── agent-ops/            # patterns for long-running agents
 └── operator-templates/   # briefs, prioritisation, model choice
@@ -35,7 +35,7 @@ ai-for-operators/
 
 ## Available now
 
-**[Context kit](context-kit/)**: most AI cost is what the agent reads, not what you ask. One
+**[context-diet](https://github.com/farqhar/context-diet)** (formerly the context kit, now its own repo): most AI cost is what the agent reads, not what you ask. One
 command shows where your tokens go:
 
 ```
@@ -83,13 +83,13 @@ Starting an AI project from scratch? The items fit together in this order:
 1. **[Prioritisation matrix](operator-templates/prioritisation-matrix/):** pick the project
 2. **[Project brief](operator-templates/project-brief/):** pin down what done means
 3. **[Which model for which job](operator-templates/model-choice/):** pick the cheapest model that does the job
-4. **[Context kit](context-kit/):** set up the folder so the agent reads only what it needs
+4. **[context-diet](https://github.com/farqhar/context-diet):** set up the folder so the agent reads only what it needs
 5. **[Session handover](agent-ops/session-handover/)** and **[agent memory](agent-ops/agent-memory/):** keep it on track for weeks
 
 Each item also works on its own. New items land as they're ready; watch the repo to catch them.
 
 ## Demo
-![The context audit run on a messy project, then on the same project reorganised: tokens loaded every session drop from 3,224 to 174](context-kit/demo.gif)
+![The context audit run on a messy project, then on the same project reorganised: tokens loaded every session drop from 3,224 to 174](https://github.com/farqhar/context-diet/raw/main/demo.gif)
 
 ## Licence
 Code is MIT. Documentation, skills and templates are CC BY 4.0 — use and adapt freely, with credit.

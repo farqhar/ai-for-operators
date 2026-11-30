@@ -72,7 +72,7 @@ python3 skill/project-brief/brief-check.py my-brief.md
 ```
 
 **3.** Save it as `docs/brief.md` in the project folder, so the agent can read it (see the
-[context kit scaffold](../../context-kit/scaffold/)).
+[context kit scaffold](https://github.com/farqhar/context-diet/tree/main/scaffold)).
 
 **Or use the skill:** copy `skill/project-brief/` into `~/.claude/skills/` (Claude Code), or zip
 it and upload it in the Skills section of the Claude app's settings, then say *"help me write a
@@ -83,7 +83,7 @@ brief for…"*. It asks one or two questions at a time and pushes for numbers.
 1. **[Prioritisation matrix](../prioritisation-matrix/):** decide which project goes first.
 2. **This brief:** pin down what that project is, and what done means.
 3. **[Which model for which job](../model-choice/):** fill in the Cost section.
-4. **[Context kit](../../context-kit/):** set up the project folder so the agent reads only what it needs.
+4. **[Context kit](https://github.com/farqhar/context-diet):** set up the project folder so the agent reads only what it needs.
 5. **[Session handover](../../agent-ops/session-handover/)** and
    **[agent memory](../../agent-ops/agent-memory/):** keep it on track while it runs.
 

@@ -1,7 +1,7 @@
 # Example: a reporting agent on day 40 (fictional)
 
 An agent supporting the Harbour Cafe loyalty pilot (the same fictional project as the
-[context kit example](../../../context-kit/example/)) has logged three entries a day for 40 days.
+[context kit example](https://github.com/farqhar/context-diet/tree/main/example)) has logged three entries a day for 40 days.
 
 - `before/memory/live.md`: 120 entries, ~3,658 tokens, all loaded every session.
 - `after/memory/`: the same memory after one rollover. `live.md` keeps the Pinned section and
